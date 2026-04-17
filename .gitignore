@@ -1,0 +1,32 @@
+# 依赖
+node_modules/
+
+# 构建产物
+dist/
+dist-electron/
+release/
+
+# 开发缓存
+.vite/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 编辑器
+.vscode/
+.idea/
+
+# 日志
+*.log
+npm-debug.log*
+
+# 环境变量
+.env
+.env.local
+
+# Demo 参考项目（本地使用，不入库）
+demo/
+
+# WorkBuddy 内存（不入库）
+.workbuddy/memory/
